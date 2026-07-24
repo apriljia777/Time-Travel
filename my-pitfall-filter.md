@@ -11,7 +11,7 @@ Here are three traps to start. Read them, then add your own at the bottom.
 - **The multitasking myth.** Doing two things at once to save time, which usually makes both take longer.
 
 ## Your trap
-
+- **Cramming.** Trying to absorb a large amount of information the day before a test.
 Add one trap you've actually run into. Give it a short name and one plain sentence.
 
 - **(your trap name).** What it looks like, in your own words.
